@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>17 个癌种的三维 PCA · UCSC Xena Toil</title>
+<style>
+*{box-sizing:border-box} body{background:#f5f6f9;color:#1f2539;margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1540px;margin:auto;padding:clamp(16px,3vw,46px)}
+header{margin-bottom:24px}h1{font-size:clamp(24px,3vw,33px);letter-spacing:-.03em;margin:5px 0 12px}small{font-weight:650;color:#625689;letter-spacing:.13em} p{color:#535a6d;margin:6px 0}
+a{text-decoration:none;color:#514378;font-weight:550}a:hover{text-decoration:underline}nav{display:flex;gap:22px;margin:14px 0}
+section{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr))}article{padding:16px 16px 12px;border:1px solid #dfe1e8;background:white;border-radius:12px;display:flex;flex-direction:column;justify-content:space-between}
+.head,.counts,.links{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}h2{margin:0;font-weight:550;font-size:16px}b{margin-right:6px;font-size:17px}img{display:block;width:100%;height:auto}
+.head span{font-size:14px;color:#565c70;font-variant-numeric:tabular-nums}.counts{font-size:13px}.counts span:before{content:"";width:9px;height:9px;display:inline-block;border-radius:50%;background:#9578bc;margin-right:5px}.counts span:nth-child(2):before{background:#ff9329}.counts span:nth-child(3):before{background:#22a722}
+.links{padding-top:10px;border-top:1px solid #e7e8ee;font-size:14px;margin-top:12px}.links a:first-child{margin-right:auto}footer{font-size:13px;color:#535a6d;margin-top:22px}
+</style>
+<main><header><small>UCSC XENA TOIL · TRAIN</small><h1>17 个癌种的三维 PCA</h1>
+<p>使用与模型训练相同的 10,699 个基因，每个癌种独立拟合 PCA。点击图片可查看原图。</p>
+<p>16 个癌种比较 TCGA 原发灶、TCGA 癌旁正常和 GTEx 正常组织。SKCM 仅比较 TCGA 原发灶和转移灶。</p>
+<nav><a href="../../UCSC_Xena_Toil_Train/sample_counts.tsv" download>下载训练样本统计表 ↓</a><a href="#skcm">查看 SKCM</a></nav></header>
+<section><article>
+ <div class="head"><h2><b>BRCA</b> 乳腺癌</h2><span>1,384 份</span></div>
+ <a href="BRCA/brca_pca_3d.png" title="打开 BRCA 原图"><img loading="lazy" width="2327" height="2222" alt="乳腺癌三维 PCA 图" src="BRCA/brca_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 1,092</span><span>癌旁 113</span><span>GTEx 179</span></div>
+ <div class="links"><a href="BRCA/brca_pca_3d.html">旋转查看</a><a href="BRCA/brca_pca_3d.png">PNG</a><a href="BRCA/brca_pca_3d.pdf">PDF</a><a href="BRCA/brca_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>LUAD</b> 肺腺癌</h2><span>859 份</span></div>
+ <a href="LUAD/luad_pca_3d.png" title="打开 LUAD 原图"><img loading="lazy" width="2327" height="2222" alt="肺腺癌三维 PCA 图" src="LUAD/luad_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 513</span><span>癌旁 59</span><span>GTEx 287</span></div>
+ <div class="links"><a href="LUAD/luad_pca_3d.html">旋转查看</a><a href="LUAD/luad_pca_3d.png">PNG</a><a href="LUAD/luad_pca_3d.pdf">PDF</a><a href="LUAD/luad_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>LUSC</b> 肺鳞癌</h2><span>835 份</span></div>
+ <a href="LUSC/lusc_pca_3d.png" title="打开 LUSC 原图"><img loading="lazy" width="2327" height="2222" alt="肺鳞癌三维 PCA 图" src="LUSC/lusc_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 498</span><span>癌旁 50</span><span>GTEx 287</span></div>
+ <div class="links"><a href="LUSC/lusc_pca_3d.html">旋转查看</a><a href="LUSC/lusc_pca_3d.png">PNG</a><a href="LUSC/lusc_pca_3d.pdf">PDF</a><a href="LUSC/lusc_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>BLCA</b> 膀胱尿路上皮癌</h2><span>435 份</span></div>
+ <a href="BLCA/blca_pca_3d.png" title="打开 BLCA 原图"><img loading="lazy" width="2327" height="2222" alt="膀胱尿路上皮癌三维 PCA 图" src="BLCA/blca_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 407</span><span>癌旁 19</span><span>GTEx 9</span></div>
+ <div class="links"><a href="BLCA/blca_pca_3d.html">旋转查看</a><a href="BLCA/blca_pca_3d.png">PNG</a><a href="BLCA/blca_pca_3d.pdf">PDF</a><a href="BLCA/blca_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>CESC</b> 宫颈癌</h2><span>317 份</span></div>
+ <a href="CESC/cesc_pca_3d.png" title="打开 CESC 原图"><img loading="lazy" width="2327" height="2222" alt="宫颈癌三维 PCA 图" src="CESC/cesc_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 304</span><span>癌旁 3</span><span>GTEx 10</span></div>
+ <div class="links"><a href="CESC/cesc_pca_3d.html">旋转查看</a><a href="CESC/cesc_pca_3d.png">PNG</a><a href="CESC/cesc_pca_3d.pdf">PDF</a><a href="CESC/cesc_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>COAD</b> 结肠腺癌</h2><span>633 份</span></div>
+ <a href="COAD/coad_pca_3d.png" title="打开 COAD 原图"><img loading="lazy" width="2327" height="2222" alt="结肠腺癌三维 PCA 图" src="COAD/coad_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 288</span><span>癌旁 41</span><span>GTEx 304</span></div>
+ <div class="links"><a href="COAD/coad_pca_3d.html">旋转查看</a><a href="COAD/coad_pca_3d.png">PNG</a><a href="COAD/coad_pca_3d.pdf">PDF</a><a href="COAD/coad_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>ESCA</b> 食管癌</h2><span>465 份</span></div>
+ <a href="ESCA/esca_pca_3d.png" title="打开 ESCA 原图"><img loading="lazy" width="2327" height="2222" alt="食管癌三维 PCA 图" src="ESCA/esca_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 181</span><span>癌旁 13</span><span>GTEx 271</span></div>
+ <div class="links"><a href="ESCA/esca_pca_3d.html">旋转查看</a><a href="ESCA/esca_pca_3d.png">PNG</a><a href="ESCA/esca_pca_3d.pdf">PDF</a><a href="ESCA/esca_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>KICH</b> 肾嫌色细胞癌</h2><span>118 份</span></div>
+ <a href="KICH/kich_pca_3d.png" title="打开 KICH 原图"><img loading="lazy" width="2327" height="2222" alt="肾嫌色细胞癌三维 PCA 图" src="KICH/kich_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 66</span><span>癌旁 25</span><span>GTEx 27</span></div>
+ <div class="links"><a href="KICH/kich_pca_3d.html">旋转查看</a><a href="KICH/kich_pca_3d.png">PNG</a><a href="KICH/kich_pca_3d.pdf">PDF</a><a href="KICH/kich_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>KIRC</b> 肾透明细胞癌</h2><span>629 份</span></div>
+ <a href="KIRC/kirc_pca_3d.png" title="打开 KIRC 原图"><img loading="lazy" width="2327" height="2222" alt="肾透明细胞癌三维 PCA 图" src="KIRC/kirc_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 530</span><span>癌旁 72</span><span>GTEx 27</span></div>
+ <div class="links"><a href="KIRC/kirc_pca_3d.html">旋转查看</a><a href="KIRC/kirc_pca_3d.png">PNG</a><a href="KIRC/kirc_pca_3d.pdf">PDF</a><a href="KIRC/kirc_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>KIRP</b> 肾乳头状细胞癌</h2><span>347 份</span></div>
+ <a href="KIRP/kirp_pca_3d.png" title="打开 KIRP 原图"><img loading="lazy" width="2327" height="2222" alt="肾乳头状细胞癌三维 PCA 图" src="KIRP/kirp_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 288</span><span>癌旁 32</span><span>GTEx 27</span></div>
+ <div class="links"><a href="KIRP/kirp_pca_3d.html">旋转查看</a><a href="KIRP/kirp_pca_3d.png">PNG</a><a href="KIRP/kirp_pca_3d.pdf">PDF</a><a href="KIRP/kirp_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>LIHC</b> 肝细胞癌</h2><span>529 份</span></div>
+ <a href="LIHC/lihc_pca_3d.png" title="打开 LIHC 原图"><img loading="lazy" width="2327" height="2222" alt="肝细胞癌三维 PCA 图" src="LIHC/lihc_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 369</span><span>癌旁 50</span><span>GTEx 110</span></div>
+ <div class="links"><a href="LIHC/lihc_pca_3d.html">旋转查看</a><a href="LIHC/lihc_pca_3d.png">PNG</a><a href="LIHC/lihc_pca_3d.pdf">PDF</a><a href="LIHC/lihc_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>PAAD</b> 胰腺腺癌</h2><span>343 份</span></div>
+ <a href="PAAD/paad_pca_3d.png" title="打开 PAAD 原图"><img loading="lazy" width="2327" height="2222" alt="胰腺腺癌三维 PCA 图" src="PAAD/paad_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 174</span><span>癌旁 4</span><span>GTEx 165</span></div>
+ <div class="links"><a href="PAAD/paad_pca_3d.html">旋转查看</a><a href="PAAD/paad_pca_3d.png">PNG</a><a href="PAAD/paad_pca_3d.pdf">PDF</a><a href="PAAD/paad_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>PRAD</b> 前列腺腺癌</h2><span>647 份</span></div>
+ <a href="PRAD/prad_pca_3d.png" title="打开 PRAD 原图"><img loading="lazy" width="2327" height="2222" alt="前列腺腺癌三维 PCA 图" src="PRAD/prad_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 495</span><span>癌旁 52</span><span>GTEx 100</span></div>
+ <div class="links"><a href="PRAD/prad_pca_3d.html">旋转查看</a><a href="PRAD/prad_pca_3d.png">PNG</a><a href="PRAD/prad_pca_3d.pdf">PDF</a><a href="PRAD/prad_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>STAD</b> 胃腺癌</h2><span>623 份</span></div>
+ <a href="STAD/stad_pca_3d.png" title="打开 STAD 原图"><img loading="lazy" width="2327" height="2222" alt="胃腺癌三维 PCA 图" src="STAD/stad_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 414</span><span>癌旁 36</span><span>GTEx 173</span></div>
+ <div class="links"><a href="STAD/stad_pca_3d.html">旋转查看</a><a href="STAD/stad_pca_3d.png">PNG</a><a href="STAD/stad_pca_3d.pdf">PDF</a><a href="STAD/stad_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>THCA</b> 甲状腺癌</h2><span>841 份</span></div>
+ <a href="THCA/thca_pca_3d.png" title="打开 THCA 原图"><img loading="lazy" width="2327" height="2222" alt="甲状腺癌三维 PCA 图" src="THCA/thca_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 504</span><span>癌旁 59</span><span>GTEx 278</span></div>
+ <div class="links"><a href="THCA/thca_pca_3d.html">旋转查看</a><a href="THCA/thca_pca_3d.png">PNG</a><a href="THCA/thca_pca_3d.pdf">PDF</a><a href="THCA/thca_pca_3d.svg">SVG</a></div>
+</article>
+<article>
+ <div class="head"><h2><b>UCEC</b> 子宫内膜癌</h2><span>281 份</span></div>
+ <a href="UCEC/ucec_pca_3d.png" title="打开 UCEC 原图"><img loading="lazy" width="2327" height="2222" alt="子宫内膜癌三维 PCA 图" src="UCEC/ucec_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 180</span><span>癌旁 23</span><span>GTEx 78</span></div>
+ <div class="links"><a href="UCEC/ucec_pca_3d.html">旋转查看</a><a href="UCEC/ucec_pca_3d.png">PNG</a><a href="UCEC/ucec_pca_3d.pdf">PDF</a><a href="UCEC/ucec_pca_3d.svg">SVG</a></div>
+</article><article id="skcm">
+ <div class="head"><h2><b>SKCM</b> 皮肤黑色素瘤</h2><span>469 份</span></div>
+ <a href="SKCM/skcm_pca_3d.png" title="打开 SKCM 原图"><img loading="lazy" width="2327" height="2222" alt="皮肤黑色素瘤三维 PCA 图" src="SKCM/skcm_pca_3d.png"></a>
+ <div class="counts"><span>原发灶 102</span><span>转移灶 367</span></div>
+ <div class="links"><a href="SKCM/skcm_pca_3d.html">旋转查看</a><a href="SKCM/skcm_pca_3d.png">PNG</a><a href="SKCM/skcm_pca_3d.pdf">PDF</a><a href="SKCM/skcm_pca_3d.svg">SVG</a></div>
+</article></section>
+<footer>各图独立计算，共 9,755 个点，对应 9,414 个不同的样本 ID。肺腺癌与肺鳞癌共用正常肺组织，三种肾癌共用正常肾皮质组织，跨图相加会重复计算部分样本。</footer></main></html>
